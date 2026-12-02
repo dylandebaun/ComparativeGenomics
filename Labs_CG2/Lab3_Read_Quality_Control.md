@@ -123,8 +123,8 @@ trimmomatic PE -Xmx6g -threads ${SLURM_CPUS_PER_TASK} \
     $FOR $REV \
     trimmed/${name}_for_paired.fq.gz trimmed/${name}_for_unpaired.fq.gz \
     trimmed/${name}_rev_paired.fq.gz trimmed/${name}_rev_unpaired.fq.gz \
-    ILLUMINACLIP:TruSeq3-PE-2.fa:2:30:10:8:false \
-    HEADCROP:10 TRAILING:3 MINLEN:40 SLIDINGWINDOW:4:15
+    ILLUMINACLIP:TruSeq3-PE-2.fa:2:30:10:8:true \
+    HEADCROP:10 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:40
 ```
 
 *Expected run time: ~3 min*
