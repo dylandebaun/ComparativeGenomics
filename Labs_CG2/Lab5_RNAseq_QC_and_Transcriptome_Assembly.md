@@ -75,7 +75,7 @@ trimmomatic PE -Xmx6g -threads ${SLURM_CPUS_PER_TASK} \
     $R1 $R2 \
     trimmed/R1_paired.fq trimmed/R1_unpaired.fq \
     trimmed/R2_paired.fq trimmed/R2_unpaired.fq \
-    ILLUMINACLIP:TruSeq3-PE.fa:2:30:10 \
+    ILLUMINACLIP:TruSeq3-PE-2.fa:2:30:10:8:true  \
     LEADING:5 TRAILING:5 SLIDINGWINDOW:4:20 MINLEN:50
 ```
 
